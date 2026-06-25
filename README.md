@@ -15,7 +15,7 @@ the good stuff is on 👉🏼 [ricdotnet](https://github.com/ricdotnet)
 - Jetbrains and Vscode
 - Wezterm, Tmux and NeoVim (Windows Terminal on Windows)
 - Ergodox Moonlander and Keychron K2 v3
-- Logitech Mx Master 3
+- Logitech Mx Master 4 and SteelSeries Aerox 3 for gaming
 - Macbook Pro 16 2019 (i9) and a Windows PC (It is beefy I promise - 64GB of ram oof)
 - Macbook Pro M3 Max (for work)
 - Monitor is MSI MPG 491C and a random Samsung on the side
